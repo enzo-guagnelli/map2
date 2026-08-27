@@ -1,0 +1,68 @@
+[
+  {
+    "id": "station-f",
+    "nom": "Station F",
+    "categorie": "lieux",
+    "sousCategorie": "incubateur",
+    "adresse": "5 Parvis Alan Turing, 75013 Paris",
+    "latitude": 48.8339,
+    "longitude": 2.3708,
+    "linkedin": "https://www.linkedin.com/company/stationf/",
+    "logo": ""
+  },
+  {
+    "id": "hec-paris",
+    "nom": "HEC Paris",
+    "categorie": "ecoles",
+    "sousCategorie": "commerce",
+    "adresse": "1 Rue de la Libération, 78350 Jouy-en-Josas",
+    "latitude": 48.7521,
+    "longitude": 2.1746,
+    "linkedin": "https://www.linkedin.com/school/hec-paris/",
+    "logo": ""
+  },
+  {
+    "id": "ecole-polytechnique",
+    "nom": "École Polytechnique",
+    "categorie": "ecoles",
+    "sousCategorie": "ingenieur",
+    "adresse": "Route de Saclay, 91128 Palaiseau",
+    "latitude": 48.7139,
+    "longitude": 2.2075,
+    "linkedin": "https://www.linkedin.com/school/ecole-polytechnique/",
+    "logo": ""
+  },
+  {
+    "id": "doctolib",
+    "nom": "Doctolib",
+    "categorie": "startups",
+    "sousCategorie": "late-stage",
+    "adresse": "53 Rue de Turbigo, 75003 Paris",
+    "latitude": 48.8657,
+    "longitude": 2.3556,
+    "linkedin": "https://www.linkedin.com/company/doctolib/",
+    "logo": ""
+  },
+  {
+    "id": "partech",
+    "nom": "Partech",
+    "categorie": "investisseurs",
+    "sousCategorie": "vc",
+    "adresse": "13 Rue Ballu, 75009 Paris",
+    "latitude": 48.879,
+    "longitude": 2.3286,
+    "linkedin": "https://www.linkedin.com/company/partechpartners/",
+    "logo": ""
+  },
+  {
+    "id": "google-paris",
+    "nom": "Google France",
+    "categorie": "bureaux",
+    "sousCategorie": "tech",
+    "adresse": "8 Rue de Londres, 75009 Paris",
+    "latitude": 48.8752,
+    "longitude": 2.3266,
+    "linkedin": "https://www.linkedin.com/company/google/",
+    "logo": ""
+  }
+]
